@@ -1,0 +1,19 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor & IDE local state
+*.swp
+*.swo
+*~
+.idea/
+.vscode/*.local
+
+# Temporary files & logs
+*.tmp
+*.bak
+*.log
+
+# Note: .scratch/ is intentionally tracked in Git (see docs/adr/0003-tracked-local-markdown-specs.md).
+# Language-specific build artifacts belong in each Independent Project's own .gitignore.
