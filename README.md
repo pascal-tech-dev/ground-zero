@@ -10,6 +10,7 @@ A personal software engineering learning monorepo dedicated to understanding how
 - [CURRICULUM.md](CURRICULUM.md) — Comprehensive engineering study curriculum with stable topic IDs across Phases 1–7 and future phase outlines.
 - [ROADMAP.md](ROADMAP.md) — Ordered implementation plan covering all 7 Phases and 24 Independent Projects, each specified across 17 structured dimensions.
 - [CONTRIBUTING.md](CONTRIBUTING.md) — Repository conventions, lean documentation rules, Git workflow, and the monorepo-root-mounted devcontainer blueprint.
+- [docs/project-kickoff.md](docs/project-kickoff.md) — Step-by-step playbook, checklists, and chat prompts for starting and completing any Independent Project.
 - [AGENTS.md](AGENTS.md) — Shared AI coding agent instructions and Matt Pocock skill routing.
 - [GLOSSARY.md](GLOSSARY.md) — Canonical ubiquitous language for the repository.
 - [docs/adr/](docs/adr/) — Architecture Decision Records documenting load-bearing structural choices.
@@ -65,6 +66,8 @@ A personal software engineering learning monorepo dedicated to understanding how
 *Future phases (Observability, Distributed Systems, Scheduling, Orchestration, and Complete Backend Applications) will be designed after completing core foundations.*
 
 ## Starting an Independent Project
+
+Follow the full step-by-step checklist, skill prompts, and worked example in [docs/project-kickoff.md](docs/project-kickoff.md). At a glance:
 
 1. Read the project's 17-section specification in [ROADMAP.md](ROADMAP.md) and its linked `Theoretical Subject` IDs in [CURRICULUM.md](CURRICULUM.md).
 2. Study the underlying theory using `research` and `teach` (and `wait-what` whenever a mechanism feels fuzzy).

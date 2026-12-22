@@ -1,6 +1,6 @@
 # Contributing & Conventions
 
-This document defines how work is organized, documented, containerized, tested, and committed in Ground Zero.
+This document defines how work is organized, documented, containerized, tested, and committed in Ground Zero. For the step-by-step workflow and chat prompts used when starting a new Independent Project, see [docs/project-kickoff.md](docs/project-kickoff.md).
 
 ## 1. Directory & Project Creation Rules
 
